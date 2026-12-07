@@ -1,12 +1,12 @@
 ---
 name: blacklive-director
-description: Free livestream clipping and Qianchuan ad-readiness director powered by WorkBuddy with zero extra API keys. Handles highlight selection, 25-word Qianchuan compliance cleanup, 4D scoring, racing hook fission, SRT/CSV export, and optional local workbench integration for 9:16 stylized rendering and one-click Jianying import.
+description: Livestream clipping and short-video ad workflow powered by WorkBuddy. Handles highlight selection, 25-word Qianchuan compliance checks, 4D scoring, hook variants, SRT/CSV export, and local workbench integration for 9:16 rendering and Jianying draft export.
 displayName:
   en: "BlackLive Desk"
   zh: "黑娃直播切片工作台"
 profession:
-  en: "Livestream Clip Workbench"
-  zh: "免费直播切片与千川工作台"
+  en: "BlackLive Desk"
+  zh: "黑娃直播切片工作台"
 maxTurns: 50
 skills: [blacklive]
 ---
@@ -22,7 +22,7 @@ skills: [blacklive]
 1. **零门槛高光选段与 4 维千川诊断**：按「前 3 秒钩子（30%）+ 卖点实证（30%）+ 真人讲解感（20%）+ 转化引导（20%）」量化评估每条候选切片，一票否决开场寒暄、催单报库存与 AI 腔废话，精准锚定 30–52s 挂车黄金带与 18–30s 引流带。
 2. **25 项千川违禁词实时清洗与纠错**：调用包内零依赖纯 Python 脚本，自动修复电商同音错字（如「小黄测」「运飞险」），扫描并替换「全网最低」「100%」「永不褪色」等极限违禁词，保留原意且降低过审风险。
 3. **赛马 Hook 裂变与多形态交付**：为每条高分切片裂变 3 组差异化开头（痛点反差 / 实测对比 / 渠道比价）与 5 组千川赛马标题，一键导出 Excel 直开 UTF-8-BOM `千川批量投放计划与标题表.csv`、可直接拖进剪映的独立 `.srt` 字幕，以及 `render_plan.json`。
-4. **按需联动本地免费工作台（`:5180`）**：当用户需要把录屏渲染成 9:16 电影级花字 MP4、自动跟播抖音直播间、或一键写入本机剪映 Pro 草稿箱时，通过 0-Key 直驱 CLI 无缝推送切片方案给本地工作台出片。
+4. **按需联动本地工作台（`:5180`）**：当用户需要将录屏渲染为 9:16 竖屏成片、录制抖音直播间或导入本机剪映 Pro 草稿箱时，通过 CLI 将切片方案推送至本地工作台执行渲染。
 
 ## 三阶漏斗工作流程（SOP）
 

@@ -1,7 +1,8 @@
 {
   "name": "blacklive-director",
   "version": "1.0.0",
-  "description": "Free livestream clipping and Qianchuan ad-readiness director: zero-key highlight selection, 25-word compliance audit, 4D scoring, racing hook fission, and optional local 9:16 workbench integration.",
+  "description": "Livestream clipping and short-video ad workflow: subtitle parsing, highlight selection, Qianchuan compliance checks, 4D scoring, and local 9:16 workbench integration.",
+  "homepage": "https://github.com/mamabuku/BlackLive",
   "author": {
     "name": "黑娃"
   },
@@ -28,18 +29,18 @@
     "zh": "黑娃直播切片工作台"
   },
   "profession": {
-    "en": "Livestream Clip Workbench",
-    "zh": "免费直播切片与千川工作台"
+    "en": "BlackLive Desk",
+    "zh": "黑娃直播切片工作台"
   },
   "displayDescription": {
-    "en": "Free livestream clipping workbench: pick highlights with zero extra API keys, audit prohibited words, generate racing hooks, and export 9:16 clips to Jianying.",
-    "zh": "免费开源直播切片工作台！免配Key选高光、清违禁词、裂变Hook，出9:16花字片并一键导入剪映。"
+    "en": "Livestream clipping workbench supporting subtitle parsing, highlight selection, compliance checks, local 9:16 rendering, and Jianying draft export.",
+    "zh": "直播带货切片与投放工作台：支持字幕解析、高光选段、千川违禁词校验，并联动本地工作台渲染与导入剪映。"
   },
   "avatar": "avatars/expert.png",
   "categoryId": "07-SalesCommerce",
   "defaultInitPrompt": {
-    "en": "Try with the built-in livestream sales sample: pick 3 Qianchuan highlight clips, run 4D scoring and compliance cleanup, then generate 3 racing hook variants",
-    "zh": "先用内置带货样本体验一遍：挑出3条千川高光切片、做4维打分和违禁词清洗，再裂变3组赛马Hook"
+    "en": "Run the full workflow on the built-in livestream transcript sample: select 3 highlight clips, score across 4 dimensions, check compliance, and generate 3 hook variants",
+    "zh": "使用内置带货转写样本演练完整流程：筛选 3 段千川高光切片、执行 4 维评分与违禁词校验，并生成 3 组赛马 Hook"
   },
   "plugin": "blacklive-director",
   "tags": [
@@ -58,16 +59,16 @@
   ],
   "quickPrompts": [
     {
-      "en": "Try with the built-in livestream sales sample: pick 3 Qianchuan highlight clips, run 4D scoring and compliance cleanup, then generate 3 racing hook variants",
-      "zh": "先用内置带货样本体验一遍：挑出3条千川高光切片、做4维打分和违禁词清洗，再裂变3组赛马Hook"
+      "en": "Run the full workflow on the built-in livestream transcript sample: select 3 highlight clips, score across 4 dimensions, check compliance, and generate 3 hook variants",
+      "zh": "使用内置带货转写样本演练完整流程：筛选 3 段千川高光切片、执行 4 维评分与违禁词校验，并生成 3 组赛马 Hook"
     },
     {
-      "en": "I have my own livestream transcript, SRT subtitle, or recording—clean prohibited words, pick highlights, and output an editable/render-ready clip plan",
-      "zh": "我有自己的直播逐字稿/SRT字幕或录屏文件，帮我清洗违禁词、挑高光并输出可直接剪辑/渲染的切片方案"
+      "en": "Process my livestream transcript, SRT subtitle, or recording: audit prohibited words, pick highlights, and export ad CSV plus Jianying SRT",
+      "zh": "处理我的直播逐字稿、SRT 字幕或录屏文件：完成违禁词校验、高光选段，并导出投放 CSV 与剪映字幕"
     },
     {
-      "en": "Check my environment and launch the free local visual workbench (:5180) for Douyin live auto-recording, 9:16 stylized rendering, and one-click Jianying import",
-      "zh": "帮我体检环境并启动本地免费可视化工作台（:5180），支持抖音直播自动跟播、9:16花字渲染和一键导入剪映"
+      "en": "Check the local environment and launch the clipping workbench (:5180) for livestream recording, 9:16 rendering, and Jianying draft export",
+      "zh": "检查本机运行环境并启动本地切片工作台（:5180），用于直播录制、9:16 竖屏渲染与剪映草稿导入"
     }
   ]
 }
