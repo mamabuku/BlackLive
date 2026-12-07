@@ -1,0 +1,17 @@
+# BlackLive Backend Core Dependencies (Cross-platform: macOS / Windows / Linux)
+# 国内镜像安装：pip install -i https://pypi.tuna.tsinghua.edu.cn/simple -r backend/requirements.txt
+
+fastapi>=0.115.0
+uvicorn>=0.32.0
+pydantic>=2.9.0
+httpx>=0.27.0
+python-multipart>=0.0.12
+opencv-python-headless>=4.10.0
+numpy>=1.26.0
+opencc-python-reimplemented>=0.1.7
+streamget>=4.0.0
+pytest>=8.0.0
+
+# Optional local ASR backends (skip if using cloud OpenAI/SiliconFlow ASR via OPENAI_API_KEY/ASR_API_KEY):
+# macOS Apple Silicon:  pip install -i https://pypi.tuna.tsinghua.edu.cn/simple mlx-whisper
+# Windows / Linux:      pip install -i https://pypi.tuna.tsinghua.edu.cn/simple faster-whisper

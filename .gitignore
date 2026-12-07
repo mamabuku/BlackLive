@@ -1,0 +1,16 @@
+node_modules/
+.venv/
+__pycache__/
+.pytest_cache/
+.logs/
+.pids/
+media/
+remotion/public/*.mp4
+remotion/public/*.json
+remotion/.bundle_cache/
+backend/*.db*
+frontend/dist/
+.DS_Store
+.env*
+!.env.example
+workbuddy-expert/dist/

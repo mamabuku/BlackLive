@@ -1,0 +1,73 @@
+{
+  "name": "blacklive-director",
+  "version": "1.0.0",
+  "description": "Free livestream clipping and Qianchuan ad-readiness director: zero-key highlight selection, 25-word compliance audit, 4D scoring, racing hook fission, and optional local 9:16 workbench integration.",
+  "author": {
+    "name": "黑娃"
+  },
+  "license": "MIT",
+  "keywords": [
+    "livestream",
+    "clipping",
+    "qianchuan",
+    "ecommerce",
+    "douyin",
+    "jianying",
+    "ad-creative"
+  ],
+  "agents": [
+    "./agents/blacklive-director.md"
+  ],
+  "skills": [
+    "./skills/blacklive"
+  ],
+  "expertType": "agent",
+  "agentName": "blacklive-director",
+  "displayName": {
+    "en": "BlackLive Desk",
+    "zh": "黑娃直播切片工作台"
+  },
+  "profession": {
+    "en": "Livestream Clip Workbench",
+    "zh": "免费直播切片与千川工作台"
+  },
+  "displayDescription": {
+    "en": "Free livestream clipping workbench: pick highlights with zero extra API keys, audit prohibited words, generate racing hooks, and export 9:16 clips to Jianying.",
+    "zh": "免费开源直播切片工作台！免配Key选高光、清违禁词、裂变Hook，出9:16花字片并一键导入剪映。"
+  },
+  "avatar": "avatars/expert.png",
+  "categoryId": "07-SalesCommerce",
+  "defaultInitPrompt": {
+    "en": "Try with the built-in livestream sales sample: pick 3 Qianchuan highlight clips, run 4D scoring and compliance cleanup, then generate 3 racing hook variants",
+    "zh": "先用内置带货样本体验一遍：挑出3条千川高光切片、做4维打分和违禁词清洗，再裂变3组赛马Hook"
+  },
+  "plugin": "blacklive-director",
+  "tags": [
+    {
+      "en": "Livestream Clipping",
+      "zh": "直播切片"
+    },
+    {
+      "en": "Qianchuan Ads",
+      "zh": "千川投流"
+    },
+    {
+      "en": "Jianying Import",
+      "zh": "剪映导入"
+    }
+  ],
+  "quickPrompts": [
+    {
+      "en": "Try with the built-in livestream sales sample: pick 3 Qianchuan highlight clips, run 4D scoring and compliance cleanup, then generate 3 racing hook variants",
+      "zh": "先用内置带货样本体验一遍：挑出3条千川高光切片、做4维打分和违禁词清洗，再裂变3组赛马Hook"
+    },
+    {
+      "en": "I have my own livestream transcript, SRT subtitle, or recording—clean prohibited words, pick highlights, and output an editable/render-ready clip plan",
+      "zh": "我有自己的直播逐字稿/SRT字幕或录屏文件，帮我清洗违禁词、挑高光并输出可直接剪辑/渲染的切片方案"
+    },
+    {
+      "en": "Check my environment and launch the free local visual workbench (:5180) for Douyin live auto-recording, 9:16 stylized rendering, and one-click Jianying import",
+      "zh": "帮我体检环境并启动本地免费可视化工作台（:5180），支持抖音直播自动跟播、9:16花字渲染和一键导入剪映"
+    }
+  ]
+}
